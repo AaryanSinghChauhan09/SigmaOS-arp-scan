@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arp-scan-maintenance
-description: Maintain SigmaOS-arp-scan (system): SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-arp-scan (system): SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-arp-scan Maintenance & Parity Skill
