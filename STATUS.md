@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `SigmaOS-arp-scan` · Version `0.1.0` · Kind `app_integration` · Category `Applications`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
 - **Test Evidence:** test.sh: syntax + metadata + isolated-HOME lifecycle checks
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
 - **Codebase Footprint:** 2 source file(s), 91 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `ci.yml`
