@@ -3,10 +3,7 @@
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+./test.sh
 ```
 
 ## Rules
