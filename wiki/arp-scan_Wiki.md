@@ -1,6 +1,6 @@
 # SigmaOS-arp-scan Component Wiki
 
-SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers.
+Integration for arp-scan: package management, config deployment, and CLI helpers.
 
 ## Overview
 

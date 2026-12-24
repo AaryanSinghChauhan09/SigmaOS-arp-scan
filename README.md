@@ -1,6 +1,6 @@
 # SigmaOS-arp-scan
 
-- **Description:** SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers.
+- **Description:** Integration for arp-scan: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected

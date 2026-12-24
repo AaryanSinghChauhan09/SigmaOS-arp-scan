@@ -1,10 +1,10 @@
 # SigmaOS-arp-scan
 
-SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers.
+Integration for arp-scan: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-arp-scan` — SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-arp-scan` — Integration for arp-scan: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers.
+- **Description:** Integration for arp-scan: package management, config deployment, and CLI helpers.
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `SigmaOS-arp-scan` · Version `0.1.0` · Kind `app_integration` · Category `Applications`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

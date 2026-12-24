@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-arp-scan` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-arp-scan` |
 | **Kebab** | `arp-scan` |
-| **Description** | SigmaOS integration for arp-scan: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for arp-scan: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
